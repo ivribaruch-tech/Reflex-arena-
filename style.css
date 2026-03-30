@@ -1,0 +1,57 @@
+/* הגדרות כלליות לדף */
+body {
+    background-color: lightblue;
+    font-family: sans-serif;
+    padding: 50px;
+    line-height: 1.6;
+    transition: background-color 0.5s ease; /* שינוי צבע רקע חלק */
+}
+
+/* אנימציה לכותרת */
+@keyframes partyText {
+    0%   { color: darkblue; transform: scale(1); }
+    50%  { color: #ff00ff;  transform: scale(1.1); text-shadow: 2px 2px 10px rgba(0,0,0,0.2); }
+    100% { color: darkblue; transform: scale(1); }
+}
+
+h1 {
+    text-align: center;
+    animation: partyText 3s infinite; /* האנימציה פועלת לנצח */
+    cursor: default;
+}
+
+/* עיצוב התמונה */
+img {
+    border: 5px solid white;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* עיצוב הכפתורים */
+.my-button {
+    background-color: darkblue;
+    color: white;
+    padding: 15px 32px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.my-button:hover {
+    background-color: #00008b;
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
